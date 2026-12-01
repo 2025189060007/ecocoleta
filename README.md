@@ -30,7 +30,7 @@ npm run dev
 
 API de teste: `GET /api/status`
 
-## Teste para rodar backend
+## Teste backend
 -cd backend
  npm install
  Copy-Item .env.example .env
