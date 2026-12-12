@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "EcoColeta",
+    "slug": "ecocoleta",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "ecocoleta",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ecocoleta.app"
+    },
+    "android": {
+      "package": "com.ecocoleta.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O EcoColeta utiliza sua localização para mostrar sua posição no mapa em relação aos pontos de coleta."
+        }
+      ]
+    ]
+  }
+}
