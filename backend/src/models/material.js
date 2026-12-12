@@ -20,6 +20,19 @@ class Material {
         return materiais[0];
     }
 
+     static async buscarAtivosPorIds(ids) {
+        if (!ids || ids.length === 0) {
+            return [];
+        }
+
+        const [materiais] = await db.query(
+            'SELECT id, nome, descricao FROM materiais WHERE id IN (?) AND ativo = TRUE',
+            [ids]
+        );
+
+        return materiais;
+    }
+    
     static async cadastrar(nome, descricao) {
         const [resultado] = await db.query(
             'INSERT INTO materiais (nome, descricao) VALUES (?, ?)',
